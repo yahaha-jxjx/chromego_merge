@@ -884,7 +884,7 @@ proxies:
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: United States_San Francisco_trojan_10139
+- name: None_None_trojan_10139
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -2528,7 +2528,7 @@ proxies:
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: United States_San Francisco_trojan_11139
+- name: None_None_trojan_11139
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -3457,7 +3457,7 @@ proxy-groups:
   - Vietnam_None_ss_10136
   - South Africa_Johannesburg_ss_10137
   - South Africa_Johannesburg_ss_10138
-  - United States_San Francisco_trojan_10139
+  - None_None_trojan_10139
   - United States_None_trojan_10140
   - Germany_Nuremberg_trojan_10141
   - Singapore_Singapore_trojan_10142
@@ -3687,7 +3687,7 @@ proxy-groups:
   - Vietnam_None_ss_11136
   - South Africa_Johannesburg_ss_11137
   - South Africa_Johannesburg_ss_11138
-  - United States_San Francisco_trojan_11139
+  - None_None_trojan_11139
   - United States_None_trojan_11140
   - Germany_Nuremberg_trojan_11141
   - Singapore_Singapore_trojan_11142
@@ -3923,7 +3923,7 @@ proxy-groups:
   - Vietnam_None_ss_10136
   - South Africa_Johannesburg_ss_10137
   - South Africa_Johannesburg_ss_10138
-  - United States_San Francisco_trojan_10139
+  - None_None_trojan_10139
   - United States_None_trojan_10140
   - Germany_Nuremberg_trojan_10141
   - Singapore_Singapore_trojan_10142
@@ -4153,7 +4153,7 @@ proxy-groups:
   - Vietnam_None_ss_11136
   - South Africa_Johannesburg_ss_11137
   - South Africa_Johannesburg_ss_11138
-  - United States_San Francisco_trojan_11139
+  - None_None_trojan_11139
   - United States_None_trojan_11140
   - Germany_Nuremberg_trojan_11141
   - Singapore_Singapore_trojan_11142
